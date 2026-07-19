@@ -3,6 +3,7 @@ using {CatalogService} from '../srv/catalog-service';
 annotate CatalogService.Products with @UI: {
 
     SelectionFields    : [
+        ID,
         name,
         status
     ],
@@ -74,6 +75,12 @@ annotate CatalogService.Products with @UI: {
 };
 
 annotate CatalogService.Products with {
+    ID     @Common.Label: '商品ID';
     name   @Common.Label: '商品名称';
     status @Common.Label: '状态';
 };
+
+annotate CatalogService.Products with @Capabilities: {FilterRestrictions: {
+    $Type             : 'Capabilities.FilterRestrictionsType',
+    RequiredProperties: [ID]
+}};

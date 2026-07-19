@@ -106,6 +106,7 @@
             "settings": {
               "contextPath": "/Products",
               "variantManagement": "Page",
+              "initialLoad": "Disabled",
               "navigation": {
                 "Products": {
                   "detail": {

@@ -3,7 +3,10 @@
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
-    "@sap/cds": "^10"
+    "@sap/cds": "^10",
+    "@sap-cloud-sdk/connectivity": "^4",
+    "@sap-cloud-sdk/http-client": "^4",
+    "@sap-cloud-sdk/resilience": "^4"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^3"
@@ -14,5 +17,13 @@
   "private": true,
   "sapux": [
     "app/products"
-  ]
+  ],
+  "cds": {
+    "requires": {
+      "carrier_service": {
+        "kind": "odata",
+        "model": "srv/external/carrier-service"
+      }
+    }
+  }
 }

@@ -92,7 +92,7 @@
           "target": "ProductsList"
         },
         {
-          "pattern": "Products({key}):?query:",
+          "pattern": "Carriers({key}):?query:",
           "name": "ProductsObjectPage",
           "target": "ProductsObjectPage"
         }
@@ -104,11 +104,11 @@
           "name": "sap.fe.templates.ListReport",
           "options": {
             "settings": {
-              "contextPath": "/Products",
+              "contextPath": "/Carriers",
               "variantManagement": "Page",
               "initialLoad": "Disabled",
               "navigation": {
-                "Products": {
+                "Carriers": {
                   "detail": {
                     "route": "ProductsObjectPage"
                   }
@@ -124,7 +124,7 @@
           "options": {
             "settings": {
               "editableHeaderContent": false,
-              "contextPath": "/Products"
+              "contextPath": "/Carriers"
             }
           }
         }
